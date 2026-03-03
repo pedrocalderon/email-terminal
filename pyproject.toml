@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_backend"
+
+[project]
+name = "email-terminal"
+version = "0.1.0"
+description = "A terminal-based email client inspired by NeoMutt, focused on Gmail"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [
+    {name = "Email Terminal Team"}
+]
+dependencies = [
+    "imap-tools>=1.5.0",
+    "textual>=0.47.0",
+    "google-auth-oauthlib>=1.0.0",
+    "keyring>=24.0.0",
+    "html2text>=2020.1.16",
+    "python-dateutil>=2.8.2",
+    "rich>=13.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "black>=23.0.0",
+    "mypy>=1.0.0",
+]
+
+[project.scripts]
+email-terminal = "src.main:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
+
+[tool.black]
+line-length = 100
+target-version = ['py39']
+
+[tool.mypy]
+python_version = "3.9"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = false

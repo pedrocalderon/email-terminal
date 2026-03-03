@@ -1,0 +1,13 @@
+# Core dependencies
+imap-tools>=1.5.0
+textual>=0.47.0
+google-auth-oauthlib>=1.0.0
+keyring>=24.0.0
+html2text>=2020.1.16
+python-dateutil>=2.8.2
+rich>=13.0.0
+
+# Development dependencies
+pytest>=7.0.0
+black>=23.0.0
+mypy>=1.0.0
